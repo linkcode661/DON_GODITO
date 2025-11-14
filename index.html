@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panadería Don Godito</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Barra superior -->
+<div class="top-bar">
+  <div class="logo" style="display: flex; align-items: center;">
+    <img src="images/logo.png" alt="" width="60" height="60">
+     <span style="color: orange; font-weight: bold; margin-left: 15px; position: relative; top: -5px;"></span>
+    <span>Panadería Don Godito</span>
+  </div>
+
+  <div class="search-container">
+  <input type="text" id="buscador" placeholder="Buscar aquí...">
+  <button id="btnBuscar" type="button">Buscar</button>
+</div>
+
+
+  <div class="user-options">
+    <a href="#">Actualizar</a>
+    <a href="#">Mi Cuenta</a>
+  </div>
+</div>
+
+
+
+
+
+
+  <!-- Menú de navegación -->
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="productos.php">Productos</a></li>
+      <li><a href="carrito.php">Carrito 🛒</a></li>
+      <li><a href="contactos.php">Contacto</a></li>
+      <li><a href="nosotros.php">Nosotros</a></li>
+    </ul>
+  </nav>
+
+  <!-- Banner -->
+  <section class="banner">
+  
+  </section>
+
+
+ <section class="productos">
+  <h2>Productos Destacados</h2>
+  <div class="grid" id="lista-productos">
+
+    <div class="card">
+      <img src="images/CORTADILLO MANTECA.jpg" alt="Cortadillo de manteca">
+      <h3>Cortadillo de manteca</h3>
+      <p>5 x S/. 2.00</p>
+      <button onclick="agregarCarrito(1, 'Cortadillo de manteca', 2.00, 'images/CORTADILLO MANTECA.jpg')">Agregar</button>
+    </div>
+
+    <div class="card">
+      <img src="images/cachitos.jpg" alt="Cachitos">
+      <h3>Cachitos</h3>
+      <p>3 x S/. 1.00</p>
+      <button onclick="agregarCarrito(2, 'Cachitos', 1.00, 'images/cachitos.jpg')">Agregar</button>
+    </div>
+
+    <div class="card">
+      <img src="images/roscas de sal.jpg" alt="Roscas de sal">
+      <h3>Roscas de sal</h3>
+      <p>5 x S/. 1.00</p>
+      <button onclick="agregarCarrito(3, 'Roscas de sal', 1.00, 'images/roscas de sal.jpg')">Agregar</button>
+    </div>
+
+  </div>
+</section>
+
+
+
+  
+
+  <!-- Footer -->
+  <footer id="contacto">
+    <h4>Contáctanos</h4>
+    <p>📍 Jr. Santa Rosa N°: 1065 - Cutervo</p>
+    <p>📞 995-069-738</p>
+    <p>📞 950-916-826</p>
+    <p>💬 929-050-239</p>
+    <p>📧 panaderiadongodito1982@gmail.com</p>
+    
+
+      <p style="text-align:center; margin-top:10px;">
+    📍 <a href="https://maps.app.goo.gl/Bhhb23EHxQEw73mZ9" target="_blank" style="color:#ff9900; text-decoration:none;">
+      Ubicación, Panadería "DON GODITO"
+      
+    </a>
+  </p>
+  
+  </footer>
+</div>
+  </section>
+  <!-- Pie de página -->
+  <footer>
+    <p>© 2025 Panadería Don Godito. Todos los derechos reservados.</p>
+  </footer>
+
+ 
+</body>
+</html>
